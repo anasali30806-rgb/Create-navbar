@@ -1,0 +1,86 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.navbar {
+    background: rgb(3, 3, 156);
+    color: white;
+    padding: 20px;
+    margin: 0%;
+}
+
+.logo {
+    display: inline-block;
+    font-size: 32px;
+}
+
+.logo span {
+    color: rgb(247, 247, 248);
+}
+
+.menu {
+    display: inline-block;
+    margin-left: 350px;
+    word-spacing: 1cm;
+}
+
+.menu li {
+    display: inline;
+    font-size: 17px;
+    color: wheat;
+    margin-left: 25px;
+}
+
+.welcome {
+    background: #36aaf8;
+}
+
+.welcome h4 {
+    color: rgb(6, 6, 90);
+    font-size: 18px;
+    padding: 20px 20px;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+}
+
+.welcome h2 {
+    color: #071de9;
+    font-size: 20px;
+     padding: 5px 15px;
+     letter-spacing: 1px;
+}
+
+.welcome h3 {
+    color: #3d10df;
+    letter-spacing: 1px;
+       padding: 5px 15px;
+       font-size: 18px;
+}
+
+.welcome p {
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    letter-spacing: 1px;
+    padding: 5px 10px;
+}
+
+.btno1 {
+   margin: 20px 20px;
+   border-radius: 18px;
+   padding: 10px 10px ;
+   color: #fbfafc;
+   background: #1504fc;
+   border: 1px solid;
+}
+
+.btno2 {
+      border-radius: 16px;
+      border: 1px solid;
+        padding: 8px 10px ;
+        background: #36aaf8;
+        color: white;
+}
